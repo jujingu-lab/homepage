@@ -42,9 +42,43 @@ export default function AboutPage() {
             <div className="text-center md:text-left">
               <p className="text-sm tracking-widest text-[var(--color-olive)] mb-4">ABOUT</p>
               <h1 className="text-4xl font-bold text-[var(--color-brown-dark)] mb-4">단초샘(구경욱)을 소개합니다</h1>
-              <p className="text-[var(--color-text-muted)] max-w-xl">
+              <p className="text-[var(--color-text-muted)] max-w-xl mb-6">
                 나다움의 가치를 믿고, 그 여정을 함께 걸어온 코칭 지도사입니다.
               </p>
+              <div className="flex flex-wrap items-center justify-center md:justify-start gap-3">
+                <a
+                  href="https://www.instagram.com/gyu1288"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 px-4 py-2 rounded-full border border-[var(--color-beige-dark)] bg-white hover:border-[var(--color-brown)] hover:shadow-sm transition-all text-sm font-medium text-[var(--color-text)]"
+                >
+                  <span>📷</span> 인스타그램
+                </a>
+                <a
+                  href="https://www.threads.com/@gyu1288"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 px-4 py-2 rounded-full border border-[var(--color-beige-dark)] bg-white hover:border-[var(--color-brown)] hover:shadow-sm transition-all text-sm font-medium text-[var(--color-text)]"
+                >
+                  <span>🧵</span> 쓰레드
+                </a>
+                <a
+                  href="https://blog.naver.com/jujingu99"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 px-4 py-2 rounded-full border border-[var(--color-beige-dark)] bg-white hover:border-[var(--color-brown)] hover:shadow-sm transition-all text-sm font-medium text-[var(--color-text)]"
+                >
+                  <span>📝</span> 블로그
+                </a>
+                <a
+                  href="https://www.youtube.com/@DANCHOSAMTV"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 px-4 py-2 rounded-full border border-[var(--color-beige-dark)] bg-white hover:border-[var(--color-brown)] hover:shadow-sm transition-all text-sm font-medium text-[var(--color-text)]"
+                >
+                  <span>▶</span> 단초TV
+                </a>
+              </div>
             </div>
           </div>
         </FadeIn>
@@ -74,6 +108,9 @@ export default function AboutPage() {
         <FadeIn>
           <h2 className="text-2xl font-bold text-[var(--color-brown-dark)] mb-8">채널 & 연락처</h2>
           <div className="flex flex-wrap gap-4">
+            <a href="https://www.instagram.com/gyu1288" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-5 py-3 rounded-full border border-[var(--color-beige-dark)] bg-white hover:shadow-sm transition-shadow text-[var(--color-text-muted)] text-sm">
+              <span>📷</span> 인스타그램
+            </a>
             <a href="https://www.threads.com/@gyu1288" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-5 py-3 rounded-full border border-[var(--color-beige-dark)] bg-white hover:shadow-sm transition-shadow text-[var(--color-text-muted)] text-sm">
               <span>🧵</span> 쓰레드
             </a>
