@@ -57,7 +57,6 @@ const programs = [
     subtitle: "내 이야기 출간 기획 코칭",
     target: "자신의 이야기를 책으로 남기고 싶은 예비 작가",
     desc: "내 안의 경험과 진솔한 이야기를 엮어 세상에 단 하나뿐인 책으로 출간하는 기획 코칭입니다. 막연한 꿈을 현실로 만들 수 있도록 기획부터 출판까지 전 과정을 함께합니다.",
-    recruiting: "https://forms.gle/qATeLseejz1QnW8EA",
     applyUrl: "https://forms.gle/qATeLseejz1QnW8EA",
     applyLabel: "내 삶을 쓰는 에세이 코칭 신청",
   },
@@ -68,7 +67,6 @@ const programs = [
     subtitle: "인터넷 신문사 창업 과정",
     target: "나만의 미디어를 만들고 싶은 누구나",
     desc: "인터넷 신문사 창업을 안내하는 과정입니다. 신문사 정체성 수립 부터 인터넷 신문사 솔루션 세팅, 기사 발행을 가이드합니다.",
-    recruiting: "https://blog.naver.com/parks07300/224238932483",
   },
 ];
 
@@ -94,9 +92,6 @@ export default function ProgramsPage() {
                 <div className="flex-1">
                   <div className="flex items-center gap-3 flex-wrap">
                     <h2 className="text-2xl font-bold text-[var(--color-brown-dark)]">{p.title}</h2>
-                    {"recruiting" in p && p.recruiting && (
-                      <a href={p.recruiting as string} target="_blank" rel="noopener noreferrer" className="text-xs font-semibold px-3 py-1 rounded-full bg-[var(--color-olive)] text-white hover:opacity-80 transition-opacity">진행 중</a>
-                    )}
                   </div>
                   <p className="text-sm text-[var(--color-olive)]">{p.subtitle}</p>
                 </div>
