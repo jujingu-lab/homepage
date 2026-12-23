@@ -4,10 +4,17 @@ import FadeIn from "@/components/FadeIn";
 
 export const metadata: Metadata = {
   title: "프로그램 | 단초샘",
-  description: "이키가이, 나살롱, 골든라이프디자인, 배움성장코칭, 마음돋보기, 책쓰기, My Media — 단초샘의 7가지 핵심 프로그램",
+  description: "부.지.런 독서모임, 이키가이, 나살롱, 골든라이프디자인, 배움성장코칭, 마음돋보기, 책쓰기, My Media — 단초샘의 8가지 핵심 프로그램",
 };
 
 const programs = [
+  {
+    slug: "부지런",
+    icon: "📚",
+    title: "부.지.런 독서모임",
+    subtitle: "부와 지혜를 LEARN하고, 배운 지혜를 RUN하다.",
+    desc: "부.지.런은 책을 통해 부와 지혜를 배우고, 배운 내용을 삶과 경제활동에 적용하는 실천 중심의 독서모임입니다.",
+  },
   {
     slug: "이키가이",
     icon: "✦",
@@ -76,7 +83,7 @@ export default function ProgramsPage() {
       <section className="bg-[var(--color-beige)] py-20 px-6 text-center">
         <FadeIn>
           <p className="text-sm tracking-widest text-[var(--color-olive)] mb-4">PROGRAMS</p>
-          <h1 className="text-4xl font-bold text-[var(--color-brown-dark)] mb-4">7가지 핵심 프로그램</h1>
+          <h1 className="text-4xl font-bold text-[var(--color-brown-dark)] mb-4">8가지 핵심 프로그램</h1>
           <p className="text-[var(--color-text-muted)] max-w-xl mx-auto">
             당신이 어떤 여정 위에 있든, 단초샘과 함께하는 프로그램이 있습니다.
           </p>
@@ -96,9 +103,11 @@ export default function ProgramsPage() {
                   <p className="text-sm text-[var(--color-olive)]">{p.subtitle}</p>
                 </div>
               </div>
-              <p className="text-xs text-[var(--color-text-muted)] bg-[var(--color-beige)] inline-block px-3 py-1 rounded-full mb-4">
-                대상: {p.target}
-              </p>
+              {"target" in p && p.target && (
+                <p className="text-xs text-[var(--color-text-muted)] bg-[var(--color-beige)] inline-block px-3 py-1 rounded-full mb-4">
+                  대상: {p.target}
+                </p>
+              )}
               <p className="text-[var(--color-text-muted)] leading-relaxed mb-6">{p.desc}</p>
               <div className="flex items-center gap-4 sm:gap-6 flex-wrap">
                 <Link

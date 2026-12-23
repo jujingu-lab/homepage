@@ -4,6 +4,14 @@ import FadeIn from "@/components/FadeIn";
 
 const programs = [
   {
+    slug: "부지런",
+    icon: "📚",
+    title: "부.지.런 독서모임",
+    desc: "부와 지혜를 LEARN하고, 배운 지혜를 RUN하다. 삶과 경제활동에 적용하는 실천 중심의 독서모임",
+    color: "bg-[var(--color-brown)]/10 border-[var(--color-brown)]",
+    iconColor: "text-[var(--color-brown)]",
+  },
+  {
     slug: "이키가이",
     icon: "✦",
     title: "이키가이",
@@ -144,7 +152,7 @@ export default function HomePage() {
         <FadeIn>
           <div className="text-center mb-16">
             <p className="text-sm tracking-widest text-[var(--color-olive)] mb-3">PROGRAMS</p>
-            <h2 className="text-3xl md:text-4xl font-bold text-[var(--color-brown-dark)]">7가지 핵심 프로그램</h2>
+            <h2 className="text-3xl md:text-4xl font-bold text-[var(--color-brown-dark)]">8가지 핵심 프로그램</h2>
           </div>
         </FadeIn>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">

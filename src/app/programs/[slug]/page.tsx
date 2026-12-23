@@ -22,15 +22,22 @@ const programs: Record<string, {
   icon: string;
   title: string;
   subtitle: string;
-  target: string;
+  target?: string;
   desc: string;
-  details: string[];
+  details?: string[];
   cta: string;
   pdfUrl?: string;
   coachingUrl?: string;
   formUrl?: string;
   reviews?: ReviewItem[];
 }> = {
+  부지런: {
+    icon: "📚",
+    title: "부.지.런 독서모임",
+    subtitle: "부와 지혜를 LEARN하고, 배운 지혜를 RUN하다.",
+    desc: "부.지.런은 책을 통해 부와 지혜를 배우고, 배운 내용을 삶과 경제활동에 적용하는 실천 중심의 독서모임입니다.",
+    cta: "부.지.런 독서모임 신청하기",
+  },
   이키가이: {
     icon: "✦",
     title: "이키가이",
@@ -265,9 +272,11 @@ export default async function ProgramDetailPage({ params }: { params: Promise<{ 
           <span className="text-5xl block mb-4 text-[var(--color-brown)]">{program.icon}</span>
           <p className="text-sm tracking-widest text-[var(--color-olive)] mb-2">{program.subtitle}</p>
           <h1 className="text-4xl font-bold text-[var(--color-brown-dark)] mb-4">{program.title}</h1>
-          <p className="text-xs bg-[var(--color-beige-dark)] inline-block px-4 py-2 rounded-full text-[var(--color-text-muted)]">
-            대상: {program.target}
-          </p>
+          {program.target && (
+            <p className="text-xs bg-[var(--color-beige-dark)] inline-block px-4 py-2 rounded-full text-[var(--color-text-muted)]">
+              대상: {program.target}
+            </p>
+          )}
         </FadeIn>
       </section>
 
@@ -275,15 +284,19 @@ export default async function ProgramDetailPage({ params }: { params: Promise<{ 
         <FadeIn>
           <p className="text-lg text-[var(--color-text-muted)] leading-relaxed mb-12 break-keep">{program.desc}</p>
 
-          <h2 className="text-xl font-bold text-[var(--color-brown-dark)] mb-6">프로그램 구성</h2>
-          <ul className="space-y-4 mb-12">
-            {program.details.map((d) => (
-              <li key={d} className="flex items-start gap-3">
-                <span className="text-[var(--color-olive)] mt-1 shrink-0">✦</span>
-                <span className="text-[var(--color-text-muted)]">{d}</span>
-              </li>
-            ))}
-          </ul>
+          {program.details && program.details.length > 0 && (
+            <>
+              <h2 className="text-xl font-bold text-[var(--color-brown-dark)] mb-6">프로그램 구성</h2>
+              <ul className="space-y-4 mb-12">
+                {program.details.map((d) => (
+                  <li key={d} className="flex items-start gap-3">
+                    <span className="text-[var(--color-olive)] mt-1 shrink-0">✦</span>
+                    <span className="text-[var(--color-text-muted)]">{d}</span>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
 
           {hasThreeTopButtons ? (
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
